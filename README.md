@@ -38,6 +38,15 @@ Designed for Windows with a clean interface, interactive charts and offline func
 
 ![Application Icon](./app-icon.png)
 
+
+### Main Dashboard
+
+![Main Dashboard](./Screenshot_retirement_inv_calk.png)
+
+### Application Icon
+
+![Application Icon](./app-icon.png)
+
 The application features a modern dark interface with an interactive investment dashboard, financial projections and customizable parameters.
 
 ## 💻 System requirements
